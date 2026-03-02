@@ -50,7 +50,7 @@ function App() {
     setTimeAndDate(moment().format("MMMM Do YYYY, h:mm:ss a"));
     axios
       .get(
-        "https://api.openweathermap.org/data/2.5/weather?lat=31.5000&lon=34.4667&appid=c331e4bfaefded08cde62c52ed59795e",
+        "https://api.openweathermap.org/data/2.5/weather?lat=31.5000&lon=34.4667&appid=",
         {
           cancelToken: new axios.CancelToken((c) => {
             cancelAxiose = c;
